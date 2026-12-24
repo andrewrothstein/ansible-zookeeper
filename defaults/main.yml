@@ -5,8 +5,8 @@ zookeeper_dl_timeout_seconds: 600
 
 zookeeper_ver:
   major: 3
-  minor: 9
-  patch: 5
+  minor: 10
+  patch: 0
 
 zookeeper_checksums:
   # http://apache.org/dist/zookeeper/zookeeper-3.4.10/zookeeper-3.4.10.tar.gz
@@ -69,3 +69,7 @@ zookeeper_checksums:
   '3.9.5': sha256:e752fe205abd9323eef8011ec3cb68adbb83678cfb5ab337159d0a40e12f93d7
   # http://apache.org/dist/zookeeper/zookeeper-3.9.6/apache-zookeeper-3.9.6-bin.tar.gz
   '3.9.6': sha256:6034c9b7b92e60b28ac1f36639f704af98f6d09e74b081664534d3004621d176
+  # https://archive.apache.org/dist/zookeeper/zookeeper-3.9.7/apache-zookeeper-3.9.7-bin.tar.gz
+  '3.9.7': sha256:d87db41fc53cf06966497489be6ee604b9bbd5f53871183a252371db75f7617c
+  # https://archive.apache.org/dist/zookeeper/zookeeper-3.10.0/apache-zookeeper-3.10.0-bin.tar.gz
+  '3.10.0': sha256:a0971cf3e1e7ecab8f5bd2b7e5e51ee1f7211eb30734e913897234f1164b364a
