@@ -1,5 +1,7 @@
 ---
-zookeeper_mirror: http://archive.apache.org/dist/zookeeper
+# The CDN only carries current releases. For an older version, override this with
+# https://archive.apache.org/dist/zookeeper or a mirror you trust.
+zookeeper_mirror: https://dlcdn.apache.org/zookeeper
 zookeeper_parent_install_dir: /usr/local
 zookeeper_dl_timeout_seconds: 600
 
